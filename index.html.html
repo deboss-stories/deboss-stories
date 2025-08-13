@@ -1,0 +1,1776 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Deboss Stories - Thrilling Tales by David Osiyemi</title>
+    <meta name="description" content="Read thrilling episodic stories by young Nigerian author David Osiyemi. Download Agent Mike episodes, leave reviews, and support emerging storytellers." />
+    <meta name="author" content="David Osiyemi" />
+    <meta name="keywords" content="stories, fiction, episodes, Agent Mike, Nigerian author, young writer, storytelling, PDF downloads" />
+    <link rel="canonical" href="https://deboss-stories.lovable.app" />
+
+    <meta property="og:title" content="Deboss Stories - Thrilling Tales by David Osiyemi" />
+    <meta property="og:description" content="Read thrilling episodic stories by young Nigerian author David Osiyemi. Download Agent Mike episodes and support emerging storytellers." />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="https://deboss-stories.lovable.app/og-image.jpg" />
+    <meta property="og:url" content="https://deboss-stories.lovable.app" />
+    <meta property="og:site_name" content="Deboss Stories" />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Deboss Stories - Thrilling Tales by David Osiyemi" />
+    <meta name="twitter:description" content="Read thrilling episodic stories by young Nigerian author David Osiyemi. Download Agent Mike episodes and support emerging storytellers." />
+    <meta name="twitter:image" content="https://deboss-stories.lovable.app/og-image.jpg" />
+
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Open+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <!-- Structured Data for SEO -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "name": "Deboss Stories",
+      "description": "Platform for thrilling episodic stories by David Osiyemi",
+      "url": "https://deboss-stories.lovable.app",
+      "author": {
+        "@type": "Person",
+        "name": "David Osiyemi",
+        "description": "Young Nigerian storyteller and author"
+      },
+      "genre": ["Fiction", "Thriller", "Action"],
+      "inLanguage": "en"
+    }
+    </script>
+
+    <style>
+        /* Reset and Base Styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            /* Paper-inspired palette */
+            --background: hsl(37, 15%, 97%);
+            --foreground: hsl(30, 25%, 8%);
+            
+            /* Warm paper tones */
+            --card: hsl(38, 20%, 99%);
+            --card-foreground: hsl(30, 25%, 8%);
+            
+            /* Rich brown primary */
+            --primary: hsl(30, 45%, 25%);
+            --primary-foreground: hsl(37, 15%, 97%);
+            
+            /* Warm cream secondary */
+            --secondary: hsl(42, 25%, 94%);
+            --secondary-foreground: hsl(30, 45%, 25%);
+            
+            /* Soft muted tones */
+            --muted: hsl(40, 20%, 92%);
+            --muted-foreground: hsl(30, 20%, 45%);
+            
+            /* Golden accent */
+            --accent: hsl(45, 85%, 65%);
+            --accent-foreground: hsl(30, 45%, 25%);
+            
+            --destructive: hsl(0, 84%, 60%);
+            --destructive-foreground: hsl(37, 15%, 97%);
+            
+            --border: hsl(40, 15%, 88%);
+            --input: hsl(40, 15%, 88%);
+            --ring: hsl(30, 45%, 25%);
+            
+            /* Typography */
+            --font-serif: 'Playfair Display', serif;
+            --font-sans: 'Open Sans', system-ui, sans-serif;
+            
+            /* Shadows */
+            --shadow-warm: 0 4px 6px -1px hsl(30, 25%, 15%, 0.1), 0 2px 4px -2px hsl(30, 25%, 15%, 0.1);
+            --shadow-story: 0 10px 15px -3px hsl(30, 25%, 15%, 0.1), 0 4px 6px -4px hsl(30, 25%, 15%, 0.1);
+            --shadow-floating: 0 20px 25px -5px hsl(30, 25%, 15%, 0.1), 0 8px 10px -6px hsl(30, 25%, 15%, 0.1);
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: var(--font-sans);
+            background: var(--background);
+            background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23d4c4a8' fill-opacity='0.03'%3E%3Cpath d='m36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+            color: var(--foreground);
+            line-height: 1.6;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+
+        h1, h2, h3, h4, h5, h6 {
+            font-family: var(--font-serif);
+            font-weight: 600;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 1rem;
+        }
+
+        /* Loading Screen */
+        .loading-screen {
+            position: fixed;
+            inset: 0;
+            background: var(--background);
+            z-index: 9999;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+            gap: 1rem;
+        }
+
+        .loading-screen.hidden {
+            opacity: 0;
+            transition: opacity 0.3s ease-out;
+        }
+
+        .story-loader {
+            font-size: 3rem;
+            font-family: var(--font-serif);
+            color: var(--primary);
+            animation: pulse 2s ease-in-out infinite;
+        }
+
+        /* Announcement Bar */
+        .announcement-bar {
+            background: hsl(45, 85%, 65%, 0.1);
+            border-bottom: 1px solid hsl(45, 85%, 65%, 0.2);
+            color: var(--accent-foreground);
+            padding: 0.5rem 0;
+            overflow: hidden;
+        }
+
+        .announcement-scroll {
+            white-space: nowrap;
+            animation: scroll 30s linear infinite;
+            font-weight: 600;
+        }
+
+        @keyframes scroll {
+            0% { transform: translateX(100%); }
+            100% { transform: translateX(-100%); }
+        }
+
+        /* Navigation */
+        .nav {
+            position: sticky;
+            top: 0;
+            z-index: 40;
+            background: hsl(30, 45%, 25%, 0.95);
+            backdrop-filter: blur(10px);
+            color: var(--primary-foreground);
+            box-shadow: var(--shadow-warm);
+        }
+
+        .nav-content {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 0.75rem 1rem;
+        }
+
+        .nav-brand {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .nav-title {
+            font-size: 1.25rem;
+            font-weight: 700;
+            font-family: var(--font-serif);
+            margin: 0;
+        }
+
+        .nav-badge {
+            background: hsl(255, 255%, 255%, 0.1);
+            padding: 0.375rem 0.75rem;
+            border-radius: 1.5rem;
+            font-size: 0.875rem;
+            font-weight: 600;
+        }
+
+        .nav-links {
+            display: flex;
+            align-items: center;
+            gap: 1.5rem;
+        }
+
+        .nav-link {
+            color: var(--primary-foreground);
+            text-decoration: none;
+            padding: 0.5rem;
+            border-radius: 0.5rem;
+            transition: all 0.2s ease;
+            cursor: pointer;
+            background: none;
+            border: none;
+            font-family: inherit;
+        }
+
+        .nav-link:hover {
+            color: var(--accent);
+            background: hsl(255, 255%, 255%, 0.1);
+        }
+
+        .mobile-menu-btn {
+            display: none;
+            background: none;
+            border: none;
+            color: var(--primary-foreground);
+            padding: 0.5rem;
+            border-radius: 0.5rem;
+            cursor: pointer;
+        }
+
+        .mobile-menu-btn:hover {
+            background: hsl(255, 255%, 255%, 0.1);
+        }
+
+        .mobile-nav {
+            display: none;
+            padding: 1rem 0;
+            border-top: 1px solid hsl(255, 255%, 255%, 0.2);
+            margin-top: 1rem;
+            flex-direction: column;
+            gap: 1rem;
+        }
+
+        .mobile-nav.active {
+            display: flex;
+        }
+
+        /* Hero Section */
+        .hero {
+            min-height: 70vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: var(--primary-foreground);
+            position: relative;
+            background: linear-gradient(rgba(48, 35, 25, 0.75), rgba(30, 20, 15, 0.8)), 
+                        url('https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=1600&q=80');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+        }
+
+        .hero-content {
+            max-width: 1000px;
+            padding: 4rem 1rem;
+            position: relative;
+            z-index: 10;
+        }
+
+        .hero h1 {
+            font-size: clamp(2.5rem, 6vw, 4rem);
+            margin-bottom: 1.5rem;
+            animation: fadeInUp 0.8s ease-out;
+        }
+
+        .hero .subtitle {
+            font-size: clamp(1.125rem, 3vw, 1.5rem);
+            margin-bottom: 2rem;
+            opacity: 0.95;
+            animation: fadeInUp 0.8s ease-out 0.3s both;
+        }
+
+        .hero .accent {
+            color: var(--accent);
+        }
+
+        .welcome-badge {
+            display: inline-block;
+            background: hsl(45, 85%, 65%, 0.2);
+            backdrop-filter: blur(10px);
+            color: var(--accent-foreground);
+            padding: 0.75rem 1.5rem;
+            border-radius: 2rem;
+            font-size: 1.125rem;
+            font-weight: 600;
+            border: 1px solid hsl(45, 85%, 65%, 0.3);
+            margin-bottom: 1.5rem;
+            animation: fadeInUp 0.8s ease-out;
+        }
+
+        /* Buttons */
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.5rem;
+            padding: 0.75rem 1.5rem;
+            border-radius: 0.5rem;
+            font-weight: 600;
+            text-decoration: none;
+            border: none;
+            cursor: pointer;
+            transition: all 0.2s ease;
+            font-family: inherit;
+            font-size: 0.875rem;
+        }
+
+        .btn-primary {
+            background: var(--primary);
+            color: var(--primary-foreground);
+            box-shadow: var(--shadow-warm);
+        }
+
+        .btn-primary:hover {
+            background: hsl(30, 45%, 20%);
+            transform: translateY(-1px);
+            box-shadow: var(--shadow-story);
+        }
+
+        .btn-secondary {
+            background: var(--secondary);
+            color: var(--secondary-foreground);
+            border: 1px solid var(--border);
+        }
+
+        .btn-secondary:hover {
+            background: hsl(42, 25%, 90%);
+        }
+
+        .btn-accent {
+            background: var(--accent);
+            color: var(--accent-foreground);
+            box-shadow: var(--shadow-warm);
+            font-size: 1.125rem;
+            padding: 1rem 2rem;
+            border-radius: 2rem;
+        }
+
+        .btn-accent:hover {
+            background: hsl(45, 85%, 60%);
+            transform: scale(1.05);
+        }
+
+        /* Cards */
+        .card {
+            background: var(--card);
+            border: 1px solid var(--border);
+            border-radius: 0.75rem;
+            box-shadow: var(--shadow-warm);
+            overflow: hidden;
+            transition: all 0.3s ease;
+        }
+
+        .card:hover {
+            box-shadow: var(--shadow-story);
+            transform: translateY(-2px);
+        }
+
+        .card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            transition: transform 0.3s ease;
+        }
+
+        .card:hover img {
+            transform: scale(1.05);
+        }
+
+        .card-content {
+            padding: 1.5rem;
+        }
+
+        .card-title {
+            font-size: 1.125rem;
+            font-weight: 700;
+            margin-bottom: 0.5rem;
+            color: var(--foreground);
+        }
+
+        .card:hover .card-title {
+            color: var(--primary);
+        }
+
+        .card-author {
+            font-size: 0.875rem;
+            color: var(--muted-foreground);
+            margin-bottom: 0.75rem;
+        }
+
+        .card-description {
+            font-size: 0.875rem;
+            color: hsl(30, 25%, 8%, 0.8);
+            margin-bottom: 1rem;
+            line-height: 1.5;
+        }
+
+        .card-actions {
+            display: flex;
+            gap: 0.5rem;
+            flex-wrap: wrap;
+        }
+
+        /* Grid Layouts */
+        .grid {
+            display: grid;
+            gap: 1.5rem;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+        }
+
+        .episodes-grid {
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            gap: 1rem;
+        }
+
+        /* Sections */
+        .section {
+            padding: 4rem 0;
+        }
+
+        .section-title {
+            font-size: clamp(2rem, 5vw, 3rem);
+            text-align: center;
+            margin-bottom: 2rem;
+            color: var(--foreground);
+        }
+
+        .about-section {
+            background: linear-gradient(to bottom, var(--background), hsl(40, 25%, 96%));
+        }
+
+        .about-content {
+            max-width: 1000px;
+            margin: 0 auto;
+            background: var(--card);
+            padding: 3rem;
+            border-radius: 1rem;
+            box-shadow: var(--shadow-story);
+            border: 1px solid var(--border);
+        }
+
+        .about-content p {
+            margin-bottom: 1.5rem;
+            font-size: 1.125rem;
+            line-height: 1.8;
+        }
+
+        .about-content strong {
+            color: var(--primary);
+        }
+
+        .about-content em {
+            color: var(--primary);
+            font-weight: 600;
+        }
+
+        /* Episodes Section */
+        .episodes-section {
+            background: hsl(40, 25%, 96%);
+        }
+
+        .season-card {
+            background: var(--card);
+            border: 1px solid var(--border);
+            border-radius: 1rem;
+            box-shadow: var(--shadow-story);
+            margin-bottom: 2rem;
+        }
+
+        .season-header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 1.5rem;
+            gap: 1rem;
+        }
+
+        .season-title {
+            font-size: 1.5rem;
+            font-weight: 700;
+            margin-bottom: 0.5rem;
+        }
+
+        .season-meta {
+            color: var(--muted-foreground);
+            font-size: 0.875rem;
+        }
+
+        .season-episodes {
+            padding: 0 1.5rem 1.5rem;
+            display: none;
+        }
+
+        .season-episodes.active {
+            display: block;
+            animation: slideDown 0.3s ease-out;
+        }
+
+        /* Search */
+        .search-container {
+            max-width: 600px;
+            margin: 0 auto 2rem;
+            position: relative;
+        }
+
+        .search-input {
+            width: 100%;
+            padding: 1rem 1rem 1rem 3rem;
+            border: 1px solid var(--border);
+            border-radius: 0.75rem;
+            background: var(--card);
+            color: var(--foreground);
+            font-size: 1rem;
+            transition: all 0.2s ease;
+        }
+
+        .search-input:focus {
+            outline: none;
+            border-color: var(--ring);
+            box-shadow: 0 0 0 2px hsl(30, 45%, 25%, 0.2);
+        }
+
+        .search-icon {
+            position: absolute;
+            left: 1rem;
+            top: 50%;
+            transform: translateY(-50%);
+            color: var(--muted-foreground);
+        }
+
+        /* Contact Section */
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            gap: 2rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .contact-card {
+            background: var(--card);
+            border: 1px solid var(--border);
+            border-radius: 1rem;
+            padding: 1.5rem;
+            box-shadow: var(--shadow-story);
+        }
+
+        .contact-title {
+            font-size: 1.25rem;
+            font-weight: 700;
+            margin-bottom: 1rem;
+            color: var(--foreground);
+        }
+
+        .form-group {
+            margin-bottom: 1rem;
+        }
+
+        .form-label {
+            display: block;
+            margin-bottom: 0.5rem;
+            font-weight: 600;
+            color: var(--foreground);
+        }
+
+        .form-input,
+        .form-textarea {
+            width: 100%;
+            padding: 0.75rem;
+            border: 1px solid var(--border);
+            border-radius: 0.5rem;
+            background: var(--card);
+            color: var(--foreground);
+            font-family: inherit;
+            transition: all 0.2s ease;
+        }
+
+        .form-textarea {
+            min-height: 120px;
+            resize: vertical;
+        }
+
+        .form-input:focus,
+        .form-textarea:focus {
+            outline: none;
+            border-color: var(--ring);
+            box-shadow: 0 0 0 2px hsl(30, 45%, 25%, 0.2);
+        }
+
+        .contact-info {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            padding: 0.75rem;
+            border-radius: 0.5rem;
+            margin-bottom: 1rem;
+            text-decoration: none;
+            transition: all 0.2s ease;
+        }
+
+        .contact-info:hover {
+            background: var(--muted);
+        }
+
+        .contact-whatsapp {
+            background: hsl(120, 100%, 96%);
+            border: 1px solid hsl(120, 100%, 85%);
+            color: hsl(120, 100%, 25%);
+        }
+
+        .contact-email {
+            background: hsl(220, 100%, 96%);
+            border: 1px solid hsl(220, 100%, 85%);
+            color: hsl(220, 100%, 25%);
+        }
+
+        .contact-actions {
+            display: flex;
+            gap: 0.75rem;
+            flex-wrap: wrap;
+            align-items: center;
+        }
+
+        /* Modals */
+        .modal {
+            position: fixed;
+            inset: 0;
+            background: rgba(0, 0, 0, 0.5);
+            backdrop-filter: blur(5px);
+            z-index: 9998;
+            display: none;
+            align-items: center;
+            justify-content: center;
+            padding: 1rem;
+        }
+
+        .modal.active {
+            display: flex;
+        }
+
+        .modal-content {
+            background: var(--card);
+            border-radius: 1rem;
+            box-shadow: var(--shadow-floating);
+            max-width: 500px;
+            width: 100%;
+            max-height: 90vh;
+            overflow-y: auto;
+        }
+
+        .modal-header {
+            padding: 1.5rem 1.5rem 0;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .modal-title {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--foreground);
+        }
+
+        .modal-close {
+            background: none;
+            border: none;
+            padding: 0.5rem;
+            cursor: pointer;
+            border-radius: 0.5rem;
+            color: var(--muted-foreground);
+        }
+
+        .modal-close:hover {
+            background: var(--muted);
+        }
+
+        .modal-body {
+            padding: 1.5rem;
+        }
+
+        /* Floating Contact */
+        .floating-contact {
+            position: fixed;
+            bottom: 1.5rem;
+            right: 1.5rem;
+            z-index: 50;
+            background: var(--accent);
+            color: var(--accent-foreground);
+            padding: 1rem;
+            border-radius: 50%;
+            box-shadow: var(--shadow-floating);
+            border: none;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            animation: float 3s ease-in-out infinite;
+            display: none;
+        }
+
+        .floating-contact:hover {
+            transform: scale(1.1);
+        }
+
+        .floating-contact.visible {
+            display: block;
+        }
+
+        /* Footer */
+        .footer {
+            background: linear-gradient(135deg, hsl(30, 45%, 25%), hsl(25, 40%, 20%));
+            color: var(--primary-foreground);
+            text-align: center;
+            padding: 2rem 0;
+        }
+
+        /* Animations */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes slideDown {
+            from {
+                opacity: 0;
+                transform: translateY(-10px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes pulse {
+            0%, 100% {
+                opacity: 1;
+            }
+            50% {
+                opacity: 0.5;
+            }
+        }
+
+        @keyframes float {
+            0%, 100% {
+                transform: translateY(0);
+            }
+            50% {
+                transform: translateY(-10px);
+            }
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .nav-links {
+                display: none;
+            }
+
+            .mobile-menu-btn {
+                display: block;
+            }
+
+            .contact-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .floating-contact.visible {
+                display: block;
+            }
+
+            .card-actions {
+                flex-direction: column;
+            }
+
+            .contact-actions {
+                flex-direction: column;
+                align-items: stretch;
+            }
+
+            .btn {
+                justify-content: center;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .hero-content {
+                padding: 2rem 1rem;
+            }
+
+            .about-content {
+                padding: 2rem;
+                margin: 0 1rem;
+            }
+
+            .season-header {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 1rem;
+            }
+        }
+
+        /* Utility Classes */
+        .hidden {
+            display: none !important;
+        }
+
+        .text-center {
+            text-align: center;
+        }
+
+        .mb-4 {
+            margin-bottom: 1rem;
+        }
+
+        .mb-6 {
+            margin-bottom: 1.5rem;
+        }
+
+        .mt-4 {
+            margin-top: 1rem;
+        }
+
+        .line-clamp-2 {
+            display: -webkit-box;
+            -webkit-line-clamp: 2;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+        }
+
+        .line-clamp-3 {
+            display: -webkit-box;
+            -webkit-line-clamp: 3;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Loading Screen -->
+    <div id="loadingScreen" class="loading-screen">
+        <div class="story-loader">Deboss Stories</div>
+        <div style="color: var(--muted-foreground); font-size: 1.125rem;">Loading amazing stories...</div>
+    </div>
+
+    <!-- Announcement Bar -->
+    <div class="announcement-bar">
+        <div class="announcement-scroll">
+            📢 Season 2 planning in progress! New arcs, new allies and more high-octane sequences coming soon. Stay tuned for updates! 🚀
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="nav">
+        <div class="container nav-content">
+            <div class="nav-brand">
+                <h1 class="nav-title">Deboss Stories</h1>
+                <span id="userBadge" class="nav-badge hidden">Welcome back!</span>
+            </div>
+
+            <div class="nav-links" id="navLinks">
+                <button class="nav-link" onclick="scrollToSection('about')">About</button>
+                <button class="nav-link" onclick="scrollToSection('novels')">Novels</button>
+                <button class="nav-link" onclick="scrollToSection('episodes')">Episodes</button>
+                <button class="nav-link" onclick="scrollToSection('contact')">Contact</button>
+                <button id="loginBtn" class="nav-link" onclick="openModal('loginModal')">
+                    <i class="fas fa-sign-in-alt"></i> Login
+                </button>
+                <button id="logoutBtn" class="nav-link hidden" onclick="logout()">
+                    <i class="fas fa-sign-out-alt"></i> Logout
+                </button>
+                <button class="nav-link" onclick="openWhatsApp()" title="WhatsApp">
+                    <i class="fab fa-whatsapp"></i>
+                </button>
+            </div>
+
+            <div class="mobile-nav" id="mobileNav">
+                <span id="mobileUserBadge" class="nav-badge hidden">Welcome back!</span>
+                <button class="nav-link" onclick="scrollToSection('about')">About</button>
+                <button class="nav-link" onclick="scrollToSection('novels')">Novels</button>
+                <button class="nav-link" onclick="scrollToSection('episodes')">Episodes</button>
+                <button class="nav-link" onclick="scrollToSection('contact')">Contact</button>
+                <button id="mobileLoginBtn" class="nav-link" onclick="openModal('loginModal')">
+                    <i class="fas fa-sign-in-alt"></i> Login
+                </button>
+                <button id="mobileLogoutBtn" class="nav-link hidden" onclick="logout()">
+                    <i class="fas fa-sign-out-alt"></i> Logout
+                </button>
+                <button class="nav-link" onclick="openWhatsApp()">
+                    <i class="fab fa-whatsapp"></i> WhatsApp
+                </button>
+            </div>
+
+            <button class="mobile-menu-btn" onclick="toggleMobileMenu()">
+                <i id="menuIcon" class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <div id="welcomeBadge" class="welcome-badge hidden">
+                Welcome back, <span id="welcomeUser"></span>! 👋
+            </div>
+            
+            <h1>
+                Stories that Move.<br>
+                <span class="accent">Worlds that Speak.</span>
+            </h1>
+            
+            <p class="subtitle">
+                Deboss Stories is David's platform for thrilling episodic tales and more. 
+                Read episodes, download PDFs, drop feedback and support young creators.
+            </p>
+            
+            <button class="btn btn-accent" onclick="scrollToSection('novels')" style="animation: fadeInUp 0.8s ease-out 0.6s both;">
+                Explore Novels
+            </button>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section about-section">
+        <div class="container">
+            <h2 class="section-title">About David & Deboss Stories</h2>
+            
+            <div class="about-content">
+                <p>
+                    <strong>David Osiyemi</strong> is a young, ambitious storyteller based in Lagos, Nigeria. Currently in SS3, David turned his childhood love for comics, animation and storytelling into a project — <strong>Deboss Stories</strong>. What started as short drafts and imaginative scenes in notebooks has grown into a structured world of episodes and seasons with vivid characters, emotional arcs and cinematic pacing.
+                </p>
+                
+                <p>
+                    Deboss Stories is built for readers who love character-driven action, twists and thoughtful pacing. David combines local flavour and universal themes — loyalty, betrayal, discipline, growth — into stories that resonate with both teens and grown readers. He writes with attention to detail: scene-setting, character beats, and dialogue that sounds natural while pushing a plot forward.
+                </p>
+                
+                <p>
+                    The flagship series, <em>Agent Mike</em>, follows a resourceful young agent as he navigates covert operations, betrayal from within, and the difficult choices of duty. Every episode is designed like a short film — concise, punchy and emotionally driven — making it ideal for readers and future animations alike.
+                </p>
+                
+                <p>
+                    Beyond his own writing, David wants Deboss Stories to be a launchpad for other young creatives. The goal is simple: give quality stories, support emerging voices, and provide a polished reading experience. This site focuses on a clean, calm reading interface — pale paper textures, large type for comfortable reading, and PDF downloads for offline enjoyment.
+                </p>
+                
+                <p>
+                    David believes that discipline, curiosity and consistency build mastery. He hopes Deboss Stories inspires other young writers to start now, to learn fast, and to keep creating. Thank you for supporting David's journey — read, share, and enjoy.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Novels Section -->
+    <section id="novels" class="section">
+        <div class="container">
+            <h2 class="section-title">Featured Novels</h2>
+            
+            <div class="search-container">
+                <i class="fas fa-search search-icon"></i>
+                <input 
+                    type="text" 
+                    id="novelSearch" 
+                    class="search-input" 
+                    placeholder="Search novels by title, author, or description..."
+                    oninput="searchContent('novels')"
+                >
+            </div>
+            
+            <div id="novelsGrid" class="grid">
+                <!-- Novels will be populated by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Episodes Section -->
+    <section id="episodes" class="section episodes-section">
+        <div class="container">
+            <h2 class="section-title">Episodes</h2>
+            
+            <div class="search-container">
+                <i class="fas fa-search search-icon"></i>
+                <input 
+                    type="text" 
+                    id="episodeSearch" 
+                    class="search-input" 
+                    placeholder="Search episodes by title or summary..."
+                    oninput="searchContent('episodes')"
+                >
+            </div>
+            
+            <div id="episodesContainer">
+                <!-- Episodes will be populated by JavaScript -->
+            </div>
+
+            <!-- Announcement -->
+            <div class="season-card mt-4">
+                <div style="padding: 1.5rem; text-align: center;">
+                    <h3 style="margin-bottom: 0.75rem; color: var(--foreground);">📢 Announcement</h3>
+                    <p style="color: var(--muted-foreground); margin: 0;">
+                        Season 2 planning in progress. New arcs, new allies and more high-octane sequences. Stay tuned.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+        <div class="container">
+            <h2 class="section-title">Contact & Reviews</h2>
+            
+            <div class="contact-grid">
+                <!-- Review Form -->
+                <div class="contact-card">
+                    <h3 class="contact-title">Write a Review for David</h3>
+                    <p style="color: var(--muted-foreground); margin-bottom: 1.5rem;">
+                        Your feedback helps David improve his storytelling. Reviews will be sent via WhatsApp.
+                    </p>
+                    
+                    <div class="form-group">
+                        <label class="form-label" for="reviewText">Your Review</label>
+                        <textarea 
+                            id="reviewText" 
+                            class="form-textarea" 
+                            placeholder="Share your thoughts, praise, feedback, or corrections..."
+                            rows="6"
+                        ></textarea>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label class="form-label" for="reviewerName">Your Name (Optional)</label>
+                        <input 
+                            type="text" 
+                            id="reviewerName" 
+                            class="form-input" 
+                            placeholder="Enter your name"
+                        >
+                    </div>
+                    
+                    <div class="contact-actions">
+                        <div class="contact-info contact-whatsapp" style="flex: 1;">
+                            <i class="fab fa-whatsapp"></i>
+                            <div>
+                                <div style="font-weight: 600;">WhatsApp</div>
+                                <div style="font-size: 0.875rem;">0805 210 7443</div>
+                            </div>
+                        </div>
+                        
+                        <button class="btn btn-accent" onclick="sendReview()">
+                            <i class="fas fa-paper-plane"></i>
+                            Send Review
+                        </button>
+                        
+                        <button class="btn btn-secondary" onclick="clearReview()">
+                            <i class="fas fa-times"></i>
+                            Clear
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Contact Info -->
+                <div style="display: flex; flex-direction: column; gap: 1.5rem;">
+                    <div class="contact-card">
+                        <h3 class="contact-title">Author Contact</h3>
+                        
+                        <a href="mailto:deofficialboss1@gmail.com" class="contact-info contact-email">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <div style="font-weight: 600;">Email</div>
+                                <div style="font-size: 0.875rem;">deofficialboss1@gmail.com</div>
+                            </div>
+                        </a>
+                        
+                        <a href="https://wa.me/2348052107443" target="_blank" class="contact-info contact-whatsapp">
+                            <i class="fab fa-whatsapp"></i>
+                            <div>
+                                <div style="font-weight: 600;">WhatsApp</div>
+                                <div style="font-size: 0.875rem;">0805 210 7443</div>
+                            </div>
+                        </a>
+                        
+                        <div style="background: var(--muted); padding: 1rem; border-radius: 0.5rem; margin-top: 1rem;">
+                            <div style="display: flex; align-items: start; gap: 0.75rem; margin-bottom: 0.75rem;">
+                                <i class="fas fa-map-marker-alt" style="color: var(--muted-foreground); margin-top: 0.25rem;"></i>
+                                <div>
+                                    <div style="font-weight: 600; margin-bottom: 0.25rem;">Address</div>
+                                    <div style="font-size: 0.875rem; color: var(--muted-foreground);">
+                                        No 1, Ajirobake Close, Salako Street,<br>
+                                        Isheri, Magodo, Lagos, Nigeria
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <button 
+                                onclick="openGoogleMaps()" 
+                                style="width: 100%; height: 120px; border: none; border-radius: 0.5rem; background: var(--secondary); cursor: pointer; display: flex; align-items: center; justify-content: center; color: var(--secondary-foreground); transition: all 0.2s ease;"
+                                onmouseover="this.style.background='var(--muted)'"
+                                onmouseout="this.style.background='var(--secondary)'"
+                            >
+                                <div style="text-align: center;">
+                                    <i class="fas fa-map" style="font-size: 2rem; margin-bottom: 0.5rem; display: block;"></i>
+                                    <div>Click to view on Google Maps</div>
+                                </div>
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-card">
+                        <h3 class="contact-title">Quick Links</h3>
+                        
+                        <button onclick="window.open('mailto:deofficialboss1@gmail.com')" style="display: block; width: 100%; text-align: left; padding: 0.75rem; background: none; border: none; border-radius: 0.5rem; cursor: pointer; color: var(--foreground); transition: all 0.2s ease;" onmouseover="this.style.background='var(--muted)'" onmouseout="this.style.background='none'">
+                            → Email the author
+                        </button>
+                        
+                        <button onclick="openWhatsApp()" style="display: block; width: 100%; text-align: left; padding: 0.75rem; background: none; border: none; border-radius: 0.5rem; cursor: pointer; color: var(--foreground); transition: all 0.2s ease;" onmouseover="this.style.background='var(--muted)'" onmouseout="this.style.background='none'">
+                            → Chat on WhatsApp
+                        </button>
+                        
+                        <button onclick="openGoogleMaps()" style="display: block; width: 100%; text-align: left; padding: 0.75rem; background: none; border: none; border-radius: 0.5rem; cursor: pointer; color: var(--foreground); transition: all 0.2s ease;" onmouseover="this.style.background='var(--muted)'" onmouseout="this.style.background='none'">
+                            → View location
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>© 2025 Deboss Stories • Built with care by David</p>
+        </div>
+    </footer>
+
+    <!-- Floating Contact Button -->
+    <button id="floatingContact" class="floating-contact" onclick="openWhatsApp()" title="Chat on WhatsApp">
+        <i class="fab fa-whatsapp" style="font-size: 1.5rem;"></i>
+    </button>
+
+    <!-- Login Modal -->
+    <div id="loginModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3 class="modal-title">Login / Sign Up</h3>
+                <button class="modal-close" onclick="closeModal('loginModal')">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            
+            <div class="modal-body">
+                <p style="color: var(--muted-foreground); margin-bottom: 1.5rem; font-size: 0.875rem;">
+                    Create an account to download PDFs and access exclusive content.
+                </p>
+                
+                <div class="form-group">
+                    <label class="form-label" for="authUsername">Username</label>
+                    <input type="text" id="authUsername" class="form-input" placeholder="Enter your username">
+                </div>
+                
+                <div class="form-group">
+                    <label class="form-label" for="authPassword">Password</label>
+                    <input type="password" id="authPassword" class="form-input" placeholder="Enter your password">
+                </div>
+                
+                <div style="display: flex; flex-direction: column; gap: 0.75rem;">
+                    <button class="btn btn-primary" onclick="login()">Sign In</button>
+                    <button class="btn btn-secondary" onclick="signup()">Create Account</button>
+                </div>
+                
+                <p style="font-size: 0.75rem; color: var(--muted-foreground); text-align: center; margin-top: 1rem;">
+                    Your data is stored locally in your browser only.
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Summary Modal -->
+    <div id="summaryModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3 id="summaryTitle" class="modal-title">Title</h3>
+                <button class="modal-close" onclick="closeModal('summaryModal')">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            
+            <div class="modal-body">
+                <p id="summaryAuthor" style="color: var(--muted-foreground); margin-bottom: 1rem;"></p>
+                <div id="summaryImage" style="text-align: center; margin-bottom: 1rem;"></div>
+                <div id="summaryContent" style="line-height: 1.6;"></div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Data
+        const novels = [
+            {
+                id: 'agent-mike-s1',
+                title: 'Agent Mike — Season 1 (Collected)',
+                author: 'David Osiyemi',
+                description: 'A cinematic, episodic spy-thriller following Agent Mike through betrayal, covert ops and heart-stopping decisions. Experience all seven episodes in one complete collection.',
+                image: 'https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=800&q=80',
+                isCollection: true
+            },
+            {
+                id: 'pride-and-prejudice',
+                title: 'Pride and Prejudice',
+                author: 'Jane Austen',
+                description: 'Classic Jane Austen novel — a timeless romance exploring themes of love, marriage, and social expectations in Regency England.',
+                image: 'https://images.unsplash.com/photo-1481627834876-b7833e8f5570?auto=format&fit=crop&w=800&q=80',
+                downloadUrl: 'https://www.gutenberg.org/files/1342/1342-pdf.pdf'
+            },
+            {
+                id: 'frankenstein',
+                title: 'Frankenstein',
+                author: 'Mary Shelley',
+                description: "Mary Shelley's groundbreaking Gothic novel about science, ambition, and the consequences of playing God.",
+                image: 'https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?w=400&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8OHx8Ym9va3N8ZW58MHx8MHx8fDA%3D',
+                downloadUrl: 'https://www.gutenberg.org/files/84/84-pdf.pdf'
+            }
+        ];
+
+        const episodes = [
+            {
+                id: 'ep1',
+                title: 'Episode 1 — The Beginning',
+                summary: 'Agent Mike and Agent Steve are training when a special mission call interrupts them. The command reveals something unexpected that forces Mike to step up.',
+                image: 'https://images.unsplash.com/photo-1511988617509-a57c8a288659?auto=format&fit=crop&w=800&q=80',
+                downloadUrl: 'https://mega.nz/file/T4ZHVBZR#c41Gfa1JD69SWLxkGzYD3Y6j8cTbSLzACueReJRaCc0',
+                season: 1,
+                episodeNumber: 1
+            },
+            {
+                id: 'ep2',
+                title: 'Episode 2 — Into the Shadows',
+                summary: 'During a routine pickup, a monstrous interruption throws Mike into a rescue — and the enemy is more than human.',
+                image: 'https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=80',
+                downloadUrl: 'https://mega.nz/file/6hJESTjI#ifaAFNRCoAjZHEViTvTg7g82e0FhAWVaIM47tZuJ4Wk',
+                season: 1,
+                episodeNumber: 2
+            },
+            {
+                id: 'ep3',
+                title: 'Episode 3 — Unmasked Truth',
+                summary: 'Mike races to the base to report a disappearance and a mystery track leads to surprising coordinates that may hold the answer.',
+                image: 'https://images.unsplash.com/photo-1481627834876-b7833e8f5570?auto=format&fit=crop&w=800&q=80',
+                downloadUrl: 'https://mega.nz/file/GwwgWAga#T5TmRydcku1xUrabexRZskIKIKG4EWuQ2YjL8tXxjcU',
+                season: 1,
+                episodeNumber: 3
+            },
+            {
+                id: 'ep4',
+                title: 'Episode 4 — Fire Within',
+                summary: 'A dangerous shipment and a city under threat push Mike into a race to intercept the enemy arms.',
+                image: 'https://images.unsplash.com/photo-1508780709619-79562169bc64?auto=format&fit=crop&w=800&q=80',
+                downloadUrl: 'https://mega.nz/file/ms50BC5S#6F1U6ArXjxcKr_T5N_Jl-ObZ11RuZr3eEn7FBuetUNU',
+                season: 1,
+                episodeNumber: 4
+            },
+            {
+                id: 'ep5',
+                title: 'Episode 5 — Rise of the Phoenix',
+                summary: 'An unexpected ally appears; alliances shift and Mike confronts truths that force him to re-evaluate trust.',
+                image: 'https://images.unsplash.com/photo-1496307042754-b4aa456c4a2d?auto=format&fit=crop&w=800&q=80',
+                downloadUrl: 'https://mega.nz/file/DwgBSZqJ#c1bIhZ5THW4V1--NCid_nL6ogjLSygKq-NalRyvtRY0',
+                season: 1,
+                episodeNumber: 5
+            },
+            {
+                id: 'ep6',
+                title: 'Episode 6 — Betrayer\'s End',
+                summary: 'Betrayal reveals itself, and the team scrambles to stop a plan that could have major consequences.',
+                image: 'https://images.unsplash.com/photo-1515879218367-8466d910aaa4?auto=format&fit=crop&w=800&q=80',
+                downloadUrl: 'https://mega.nz/file/ep5HALbA#2I98208NGKH65_SiM6OcHFQsWGKtVwb2-wrrSri7P5g',
+                season: 1,
+                episodeNumber: 6
+            },
+            {
+                id: 'ep7',
+                title: 'Episode 7 — Redemption',
+                summary: 'A tense finale: Mike must choose the hard route to save lives. The season closes with a mixture of loss and hope.',
+                image: 'https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=80',
+                downloadUrl: 'https://mega.nz/file/T05X1RYD#bbqAIKyBlJWyFILCP3QbrQJ_uemaHjMuXE-Sr0B8Ec8',
+                season: 1,
+                episodeNumber: 7
+            }
+        ];
+
+        // Global state
+        let currentUser = localStorage.getItem('loggedUser');
+        let isSearching = false;
+
+        // Initialize app
+        document.addEventListener('DOMContentLoaded', function() {
+            // Hide loading screen after 2 seconds
+            setTimeout(() => {
+                const loadingScreen = document.getElementById('loadingScreen');
+                loadingScreen.classList.add('hidden');
+                setTimeout(() => {
+                    loadingScreen.style.display = 'none';
+                }, 300);
+            }, 2000);
+
+            // Initialize UI
+            updateUIForUser();
+            renderNovels();
+            renderEpisodes();
+            setupFloatingContact();
+        });
+
+        // Authentication functions
+        function login() {
+            const username = document.getElementById('authUsername').value.trim();
+            const password = document.getElementById('authPassword').value.trim();
+
+            if (!username || !password) {
+                showToast('Please enter both username and password.', 'error');
+                return;
+            }
+
+            const users = JSON.parse(localStorage.getItem('de_users') || '[]');
+            const user = users.find(u => u.username === username && u.password === password);
+
+            if (user) {
+                currentUser = username;
+                localStorage.setItem('loggedUser', username);
+                closeModal('loginModal');
+                updateUIForUser();
+                showToast(`Welcome back, ${username}!`, 'success');
+                document.getElementById('authUsername').value = '';
+                document.getElementById('authPassword').value = '';
+            } else {
+                showToast('Invalid credentials. Please try again.', 'error');
+            }
+        }
+
+        function signup() {
+            const username = document.getElementById('authUsername').value.trim();
+            const password = document.getElementById('authPassword').value.trim();
+
+            if (!username || !password) {
+                showToast('Please provide username and password to sign up.', 'error');
+                return;
+            }
+
+            const users = JSON.parse(localStorage.getItem('de_users') || '[]');
+            
+            if (users.find(u => u.username === username)) {
+                showToast('Username already exists. Please choose another.', 'error');
+                return;
+            }
+
+            users.push({ username, password });
+            localStorage.setItem('de_users', JSON.stringify(users));
+            showToast('Account created successfully! You can now login.', 'success');
+            document.getElementById('authPassword').value = '';
+        }
+
+        function logout() {
+            currentUser = null;
+            localStorage.removeItem('loggedUser');
+            updateUIForUser();
+            showToast('Logged out successfully.', 'success');
+        }
+
+        function updateUIForUser() {
+            const userBadge = document.getElementById('userBadge');
+            const mobileUserBadge = document.getElementById('mobileUserBadge');
+            const welcomeBadge = document.getElementById('welcomeBadge');
+            const welcomeUser = document.getElementById('welcomeUser');
+            const loginBtn = document.getElementById('loginBtn');
+            const logoutBtn = document.getElementById('logoutBtn');
+            const mobileLoginBtn = document.getElementById('mobileLoginBtn');
+            const mobileLogoutBtn = document.getElementById('mobileLogoutBtn');
+
+            if (currentUser) {
+                userBadge.textContent = `Welcome, ${currentUser}`;
+                userBadge.classList.remove('hidden');
+                mobileUserBadge.textContent = `Welcome, ${currentUser}`;
+                mobileUserBadge.classList.remove('hidden');
+                welcomeUser.textContent = currentUser;
+                welcomeBadge.classList.remove('hidden');
+                loginBtn.classList.add('hidden');
+                logoutBtn.classList.remove('hidden');
+                mobileLoginBtn.classList.add('hidden');
+                mobileLogoutBtn.classList.remove('hidden');
+            } else {
+                userBadge.classList.add('hidden');
+                mobileUserBadge.classList.add('hidden');
+                welcomeBadge.classList.add('hidden');
+                loginBtn.classList.remove('hidden');
+                logoutBtn.classList.add('hidden');
+                mobileLoginBtn.classList.remove('hidden');
+                mobileLogoutBtn.classList.add('hidden');
+            }
+        }
+
+        // UI Functions
+        function toggleMobileMenu() {
+            const mobileNav = document.getElementById('mobileNav');
+            const menuIcon = document.getElementById('menuIcon');
+            
+            mobileNav.classList.toggle('active');
+            
+            if (mobileNav.classList.contains('active')) {
+                menuIcon.className = 'fas fa-times';
+            } else {
+                menuIcon.className = 'fas fa-bars';
+            }
+        }
+
+        function scrollToSection(sectionId) {
+            const element = document.getElementById(sectionId);
+            if (element) {
+                element.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            }
+            
+            // Close mobile menu if open
+            const mobileNav = document.getElementById('mobileNav');
+            const menuIcon = document.getElementById('menuIcon');
+            mobileNav.classList.remove('active');
+            menuIcon.className = 'fas fa-bars';
+        }
+
+        function openModal(modalId) {
+            const modal = document.getElementById(modalId);
+            modal.classList.add('active');
+            
+            if (modalId === 'loginModal') {
+                document.getElementById('authUsername').focus();
+            }
+        }
+
+        function closeModal(modalId) {
+            const modal = document.getElementById(modalId);
+            modal.classList.remove('active');
+        }
+
+        function openSummary(title, author, content, image) {
+            document.getElementById('summaryTitle').textContent = title;
+            document.getElementById('summaryAuthor').textContent = author ? `by ${author}` : '';
+            document.getElementById('summaryContent').textContent = content;
+            
+            const imageContainer = document.getElementById('summaryImage');
+            if (image) {
+                imageContainer.innerHTML = `<img src="${image}" alt="${title}" style="max-width: 300px; width: 100%; height: auto; border-radius: 0.5rem; box-shadow: var(--shadow-warm);">`;
+            } else {
+                imageContainer.innerHTML = '';
+            }
+            
+            openModal('summaryModal');
+        }
+
+        function setupFloatingContact() {
+            const floatingContact = document.getElementById('floatingContact');
+            
+            window.addEventListener('scroll', () => {
+                if (window.scrollY > 200 && window.innerWidth < 1024) {
+                    floatingContact.classList.add('visible');
+                } else {
+                    floatingContact.classList.remove('visible');
+                }
+            });
+        }
+
+        // Content rendering
+        function renderNovels() {
+            const grid = document.getElementById('novelsGrid');
+            const searchQuery = document.getElementById('novelSearch').value.toLowerCase();
+            
+            let filteredNovels = novels;
+            if (searchQuery) {
+                filteredNovels = novels.filter(novel =>
+                    novel.title.toLowerCase().includes(searchQuery) ||
+                    novel.author.toLowerCase().includes(searchQuery) ||
+                    novel.description.toLowerCase().includes(searchQuery)
+                );
+            }
+
+            if (filteredNovels.length === 0) {
+                grid.innerHTML = `
+                    <div style="grid-column: 1 / -1; text-align: center; padding: 3rem;">
+                        <p style="font-size: 1.125rem; color: var(--muted-foreground);">
+                            No novels found matching "${searchQuery}"
+                        </p>
+                    </div>
+                `;
+                return;
+            }
+
+            grid.innerHTML = filteredNovels.map(novel => `
+                <div class="card">
+                    <img src="${novel.image}" alt="${novel.title}" loading="lazy">
+                    <div class="card-content">
+                        <h3 class="card-title line-clamp-2">${novel.title}</h3>
+                        <p class="card-author">by ${novel.author}</p>
+                        <p class="card-description line-clamp-3">${novel.description}</p>
+                        <div class="card-actions">
+                            ${novel.downloadUrl ? 
+                                `<button class="btn btn-primary" onclick="handleDownload('${novel.downloadUrl}')">
+                                    <i class="fas fa-download"></i> Download
+                                </button>` :
+                                `<button class="btn btn-primary" onclick="scrollToSection('episodes')">
+                                    <i class="fas fa-eye"></i> View Episodes
+                                </button>`
+                            }
+                            <button class="btn btn-secondary" onclick="openSummary('${novel.title}', '${novel.author}', '${novel.description}', '${novel.image}')">
+                                Summary
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        function renderEpisodes() {
+            const container = document.getElementById('episodesContainer');
+            const searchQuery = document.getElementById('episodeSearch').value.toLowerCase();
+
+            if (searchQuery) {
+                // Show search results
+                const filteredEpisodes = episodes.filter(episode =>
+                    episode.title.toLowerCase().includes(searchQuery) ||
+                    episode.summary.toLowerCase().includes(searchQuery)
+                );
+
+                if (filteredEpisodes.length === 0) {
+                    container.innerHTML = `
+                        <div style="text-align: center; padding: 3rem;">
+                            <p style="font-size: 1.125rem; color: var(--muted-foreground);">
+                                No episodes found matching "${searchQuery}"
+                            </p>
+                        </div>
+                    `;
+                    return;
+                }
+
+                container.innerHTML = `
+                    <h3 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 1.5rem; color: var(--foreground);">
+                        Search Results (${filteredEpisodes.length})
+                    </h3>
+                    <div class="grid episodes-grid">
+                        ${filteredEpisodes.map(episode => createEpisodeCard(episode)).join('')}
+                    </div>
+                `;
+            } else {
+                // Show seasons
+                container.innerHTML = `
+                    <div class="season-card">
+                        <div class="season-header">
+                            <div>
+                                <h3 class="season-title">Season 1 — Agent Mike</h3>
+                                <p class="season-meta">Deboss Stories • ${episodes.length} Episodes</p>
+                            </div>
+                            <button class="btn btn-secondary" onclick="toggleSeason(1)">
+                                <i id="seasonIcon1" class="fas fa-chevron-down"></i>
+                                <span id="seasonText1">Show Episodes</span>
+                            </button>
+                        </div>
+                        <div id="season1Episodes" class="season-episodes">
+                            <div class="grid episodes-grid">
+                                ${episodes.map(episode => createEpisodeCard(episode)).join('')}
+                            </div>
+                        </div>
+                    </div>
+                `;
+            }
+        }
+
+        function createEpisodeCard(episode) {
+            return `
+                <div class="card">
+                    <div style="position: relative;">
+                        <img src="${episode.image}" alt="${episode.title}" loading="lazy">
+                        <div style="position: absolute; top: 0.75rem; left: 0.75rem; background: var(--primary); color: var(--primary-foreground); padding: 0.25rem 0.5rem; border-radius: 0.25rem; font-size: 0.75rem; font-weight: 600;">
+                            Episode ${episode.episodeNumber}
+                        </div>
+                    </div>
+                    <div class="card-content" style="height: 180px;">
+                        <h3 class="card-title line-clamp-2" style="font-size: 1rem;">${episode.title}</h3>
+                        <p class="card-description line-clamp-3" style="flex: 1;">${episode.summary}</p>
+                        <div class="card-actions">
+                            <button class="btn btn-primary" onclick="handleRead('${episode.downloadUrl}', '${episode.title}')" style="flex: 1;">
+                                <i class="fas fa-play"></i> Read
+                            </button>
+                            <button class="btn btn-secondary" onclick="handleDownload('${episode.downloadUrl}')">
+                                <i class="fas fa-download"></i>
+                            </button>
+                            <button class="btn btn-secondary" onclick="openSummary('${episode.title}', '', '${episode.summary}', '${episode.image}')">
+                                Summary
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            `;
+        }
+
+        function toggleSeason(season) {
+            const episodesDiv = document.getElementById(`season${season}Episodes`);
+            const icon = document.getElementById(`seasonIcon${season}`);
+            const text = document.getElementById(`seasonText${season}`);
+
+            if (episodesDiv.classList.contains('active')) {
+                episodesDiv.classList.remove('active');
+                icon.className = 'fas fa-chevron-down';
+                text.textContent = 'Show Episodes';
+            } else {
+                episodesDiv.classList.add('active');
+                icon.className = 'fas fa-chevron-up';
+                text.textContent = 'Hide Episodes';
+            }
+        }
+
+        // Download and PDF functions
+        function handleDownload(url) {
+            if (!currentUser) {
+                showToast('Please login to download PDFs.', 'error');
+                openModal('loginModal');
+                return;
+            }
+
+            window.open(url, '_blank');
+            showToast('Download started!', 'success');
+        }
+
+        function handleRead(url, title) {
+            if (!currentUser) {
+                showToast('Please login to read episodes.', 'error');
+                openModal('loginModal');
+                return;
+            }
+
+            // For demo purposes, just open in new tab
+            // In a real implementation, you could open a PDF viewer modal
+            window.open(url, '_blank');
+            showToast(`Opening ${title}...`, 'success');
+        }
+
+        // Search functions
+        function searchContent(type) {
+            if (type === 'novels') {
+                renderNovels();
+            } else if (type === 'episodes') {
+                renderEpisodes();
+            }
+        }
+
+        // Contact functions
+        function sendReview() {
+            const reviewText = document.getElementById('reviewText').value.trim();
+            const reviewerName = document.getElementById('reviewerName').value.trim();
+
+            if (!reviewText) {
+                showToast('Please write a review first.', 'error');
+                return;
+            }
+
+            const message = `Deboss Stories Review from ${reviewerName || 'Anonymous'}:\n\n${reviewText}`;
+            const whatsappUrl = `https://wa.me/2348052107443?text=${encodeURIComponent(message)}`;
+            
+            window.open(whatsappUrl, '_blank');
+            showToast('Opening WhatsApp to send your review...', 'success');
+        }
+
+        function clearReview() {
+            document.getElementById('reviewText').value = '';
+            document.getElementById('reviewerName').value = '';
+            showToast('Review form cleared.', 'success');
+        }
+
+        function openWhatsApp() {
+            window.open('https://wa.me/2348052107443', '_blank');
+        }
+
+        function openGoogleMaps() {
+            const address = 'No 1, Ajirobake Close, Salako Street, Isheri, Magodo, Lagos, Nigeria';
+            const mapsUrl = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(address)}`;
+            window.open(mapsUrl, '_blank');
+        }
+
+        // Toast notification function
+        function showToast(message, type = 'info') {
+            // Create toast element
+            const toast = document.createElement('div');
+            toast.style.cssText = `
+                position: fixed;
+                top: 20px;
+                right: 20px;
+                z-index: 10000;
+                background: ${type === 'error' ? 'var(--destructive)' : type === 'success' ? '#10b981' : 'var(--primary)'};
+                color: white;
+                padding: 1rem 1.5rem;
+                border-radius: 0.5rem;
+                box-shadow: var(--shadow-floating);
+                transform: translateX(100%);
+                transition: transform 0.3s ease;
+                max-width: 300px;
+                word-wrap: break-word;
+            `;
+            
+            toast.innerHTML = `
+                <div style="display: flex; align-items: center; gap: 0.5rem;">
+                    <i class="fas fa-${type === 'error' ? 'exclamation-triangle' : type === 'success' ? 'check-circle' : 'info-circle'}"></i>
+                    <span>${message}</span>
+                </div>
+            `;
+
+            document.body.appendChild(toast);
+
+            // Animate in
+            setTimeout(() => {
+                toast.style.transform = 'translateX(0)';
+            }, 100);
+
+            // Animate out and remove
+            setTimeout(() => {
+                toast.style.transform = 'translateX(100%)';
+                setTimeout(() => {
+                    document.body.removeChild(toast);
+                }, 300);
+            }, 3000);
+        }
+
+        // Close modals when clicking outside
+        document.addEventListener('click', function(e) {
+            if (e.target.classList.contains('modal')) {
+                e.target.classList.remove('active');
+            }
+        });
+
+        // Handle escape key to close modals
+        document.addEventListener('keydown', function(e) {
+            if (e.key === 'Escape') {
+                const activeModal = document.querySelector('.modal.active');
+                if (activeModal) {
+                    activeModal.classList.remove('active');
+                }
+            }
+        });
+
+        // Handle Enter key in forms
+        document.getElementById('authUsername').addEventListener('keypress', function(e) {
+            if (e.key === 'Enter') {
+                document.getElementById('authPassword').focus();
+            }
+        });
+
+        document.getElementById('authPassword').addEventListener('keypress', function(e) {
+            if (e.key === 'Enter') {
+                login();
+            }
+        });
+    </script>
+</body>
+</html>
